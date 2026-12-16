@@ -1,0 +1,14 @@
+{
+  "name": "send-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "cofound build",
+    "start": "cofound build && cofound start --address 127.0.0.1 --port 1443 --workers 1",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "co-send": "file:../../infra/co-send",
+    "cofound": "file:../.."
+  }
+}

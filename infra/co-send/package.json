@@ -1,0 +1,8 @@
+{
+  "name": "co-send",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  }
+}
