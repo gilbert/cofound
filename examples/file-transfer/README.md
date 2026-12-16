@@ -1,4 +1,4 @@
-# Send
+# File Transfer
 
 With Cofound installed in the repository root, run `npm install` once in
 this folder, then `npm start`. In another terminal run

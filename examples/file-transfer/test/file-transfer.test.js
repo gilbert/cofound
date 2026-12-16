@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { makeTestServer } from 'cofound/server/test-utils'
-import { sendServer } from 'co-send'
+import { fileTransferServer } from 'co-file-transfer'
 
 async function setup(t, ttl) {
   const server = await makeTestServer(app => {
-    sendServer(app, { uploadCode: 'test', maxBytes: 100, ttl })
+    fileTransferServer(app, { uploadCode: 'test', maxBytes: 100, ttl })
   })
   t.after(() => server.close())
   const base = 'http://localhost:' + server.port

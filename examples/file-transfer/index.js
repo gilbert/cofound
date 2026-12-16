@@ -1,5 +1,5 @@
 import s from 'cofound'
-import { upload, download } from 'co-send/client'
+import { upload, download } from 'co-file-transfer/client'
 
 const Button = s`button
   background #154e45
@@ -82,7 +82,7 @@ s.mount(s(() => {
     font 16px/1.5 system-ui, sans-serif
     color #173c36
   `(
-    s`small color #367365; font-weight 700; letter-spacing 2px`('COFOUND / SEND'),
+    s`small color #367365; font-weight 700; letter-spacing 2px`('COFOUND / FILE TRANSFER'),
     s`h1 line-height 1.15; letter-spacing -1px`(
       fragment ? 'A file for you' : link ? 'Your link is ready' : 'Send a file'
     ),

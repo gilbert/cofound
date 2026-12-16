@@ -1,5 +1,5 @@
 {
-  "name": "co-send",
+  "name": "co-file-transfer",
   "type": "module",
   "exports": {
     ".": "./index.js",

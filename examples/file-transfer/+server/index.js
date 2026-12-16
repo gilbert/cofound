@@ -1,8 +1,8 @@
 import { randomBytes } from 'node:crypto'
-import { sendServer } from 'co-send'
+import { fileTransferServer } from 'co-file-transfer'
 
-export default function send(app) {
+export default function fileTransfer(app) {
   const uploadCode = randomBytes(12).toString('hex')
   console.log('Upload code:', uploadCode)
-  sendServer(app, { uploadCode })
+  fileTransferServer(app, { uploadCode })
 }

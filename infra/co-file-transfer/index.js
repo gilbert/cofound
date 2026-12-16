@@ -3,7 +3,7 @@ import { timingSafeEqual } from 'node:crypto'
 // IV, encrypted filename length and authentication tag, even for an empty file.
 const minimumBytes = 12 + 2 + 16
 
-export function sendServer(app, { uploadCode, ttl = 60 * 60 * 1000, maxBytes = 128 * 1024 ** 2 }) {
+export function fileTransferServer(app, { uploadCode, ttl = 60 * 60 * 1000, maxBytes = 128 * 1024 ** 2 }) {
   if (!uploadCode) throw new Error('An upload code is required')
   const secret = Buffer.from(uploadCode)
   const files = new Map()

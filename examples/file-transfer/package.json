@@ -1,5 +1,5 @@
 {
-  "name": "send-example",
+  "name": "file-transfer-example",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,7 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "co-send": "file:../../infra/co-send",
+    "co-file-transfer": "file:../../infra/co-file-transfer",
     "cofound": "file:../.."
   }
 }
